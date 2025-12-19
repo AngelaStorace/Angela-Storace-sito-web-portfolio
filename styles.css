@@ -1,0 +1,238 @@
+body {
+  width: 100%;
+  height: 100%;
+  background-color: lightyellow;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.lista{
+  width: 100%;
+  height: 60px;
+  background-color: lightyellow;
+  margin-top: 0;
+  margin-bottom: 0;
+  margin-left: 180px;
+}
+
+.nome{
+  position: relative;
+  left: 2px;
+}
+
+/* Lista corretta */
+ul {
+  list-style: none;
+  display: flex;
+  justify-self: end;
+  margin: 1px 500px;
+  padding: 0;
+
+}
+
+li{
+  position: relative;
+  margin: 17px;
+  left: 250px;
+}
+/* Elementi della lista */
+.lista, li, .cambio{
+  margin-top: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 400; /* regular */
+  color: darkblue;
+  cursor: pointer;
+
+}
+a{
+text-decoration: none;
+color: inherit;
+}
+
+
+/* Testo nome */
+p {
+  font-family: "Poor Story", system-ui;
+  font-weight: 600; /* semibold */
+  font-size: 24px;
+  color: darkblue;
+  position: relative;
+  top: -52px;
+  left: 180px;
+  cursor: pointer;
+  
+}
+
+/* Sezione info */
+.info {
+  width: 100%;
+  height: 400px;
+  background-color: lightyellow;
+  display: flex;
+  position: relative;
+  justify-content: center;
+}
+.seconda-section{
+  width: 50%;
+  height: 400px;
+  background-color: lightyellow;
+  position: relative;
+  right: 50px;
+}
+.saluto{
+  position: relative;
+  top: 80px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-size: 30px;
+  margin:  40px;
+  position: relative;
+  right: 45px;
+  }
+
+.web-design{
+   position: relative;
+   bottom: 50px;
+   
+  }
+  
+
+h1{
+  position: relative;
+  top: 50px;
+  left: 150px;
+  font-family: "Poppins", sans-serif;
+  font-weight:800;
+  color: darkblue;
+  font-size: 80px;
+}
+
+
+
+#spazio{
+  width:100%;
+  height: 90px;
+  background-color: lightyellow;
+  margin-top: 100px;
+  display: flex;
+  align-items: flex-end; /* spinge l'h2 in basso */
+  cursor: pointer;
+  
+}
+h2{
+  margin: 0;
+  position: relative;
+  left: 570px;
+  bottom: 60px;
+  font-family: "Poppins", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  color:rgb(255,225,53);
+}
+
+.container-testo{
+  width: 100%;
+  height:100px;
+  background-color: lightyellow;
+  
+}
+
+.testo-lorem{
+  width: 50%;
+  height:100px;
+  
+}
+
+.lorem{
+  font-size: 19px;
+  margin-top: 10px;
+  position: relative;
+  margin-left: 190px;
+}
+
+#lavoro{
+  margin: 0;
+  position: relative;
+  top: 20px;
+  left: 290px;
+  bottom: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  color:rgb(255,225,53);
+}
+
+.lorem-2{
+  font-size: 19px;
+  margin-top: 90px;
+  position: relative;
+  left: 74px;
+  
+  
+ 
+}
+
+.container-progetti{
+  width: 100%;
+  height: 400px;
+  background-color: lightyellow;
+  position: relative;
+  bottom: 50px;
+  display: inline-flex;
+  
+   
+}
+
+.primo-progetto{
+  width: 400px;
+  height: 400px;
+  background-color: rlightyellow;
+  border: 5px solid rgb(255,225,53);
+  border-radius: 10px;
+  position: relative;
+  left: 70px;
+  top: 30px;
+  bottom: 30px;
+ 
+}
+
+.secondo-progetto{
+  width: 400px;
+  height: 400px;
+  background-color: rlightyellow;
+  border: 5px solid rgb(255,225,53);
+  border-radius: 10px;
+  object-fit: contain;
+  position: relative;
+  left: 130px;
+  top: 30px;
+  bottom: 30px;
+}
+
+.terzo-progetto{
+  width: 400px;
+  height: 400px;
+  background-color: rlightyellow;
+  border: 5px solid rgb(255,225,53);
+  border-radius: 10px;
+  object-fit: contain;
+  position: relative;
+  left: 200px;
+  top: 30px;
+  bottom: 30px;
+}
+
+
+  .pizzeria{
+    width: 400px;
+    height: auto;
+    object-fit: cover;
+    
+  }
+
+  .calmora{
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+  }
