@@ -188,8 +188,9 @@ h2{
   width: 400px;
   height: 400px;
   background-color: rlightyellow;
-  border: 5px solid rgb(255,225,53);
-  border-radius: 10px;
+   box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-webkit-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-moz-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
   position: relative;
   left: 70px;
   top: 30px;
@@ -201,8 +202,9 @@ h2{
   width: 400px;
   height: 400px;
   background-color: rlightyellow;
-  border: 5px solid rgb(255,225,53);
-  border-radius: 10px;
+ box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-webkit-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-moz-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
   object-fit: contain;
   position: relative;
   left: 130px;
@@ -214,8 +216,9 @@ h2{
   width: 400px;
   height: 400px;
   background-color: rlightyellow;
-  border: 5px solid rgb(255,225,53);
-  border-radius: 10px;
+   box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-webkit-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
+-moz-box-shadow: 1px 13px 56px 0px rgba(255,225,53,0.79);
   object-fit: contain;
   position: relative;
   left: 200px;
@@ -235,4 +238,5 @@ h2{
     width: 400px;
     height: 400px;
     object-fit: cover;
+
   }
